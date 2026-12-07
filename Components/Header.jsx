@@ -34,10 +34,10 @@ export default function Header() {
           </Link>
 
           {/* Phone Contact Button */}
-          <Link href={"tel:541-343-8000"}>
+          <Link href={"tel:541-362-3838"}>
           <div className="flex items-center gap-2 bg-neutral-100 rounded-[5px] px-3 md:px-4 py-2 h-[36px] md:h-[40px]">
             <Phone className="w-5 h-5 md:w-6 md:h-6 text-brand-blue" />
-            <span className="text-brand-blue font-inter text-[13px] md:text-[15px]">541-343-8000</span>
+            <span className="text-brand-blue font-inter text-[13px] md:text-[15px]">541-362-3838</span>
           </div>
           </Link>
         </div>
@@ -296,14 +296,14 @@ export default function Header() {
 
             {/* Call Button */}
             <a
-              href="tel:541-343-8000"
+              href="tel:541-362-3838"
               className={`flex items-center justify-center gap-3 w-full bg-white/10 backdrop-blur-sm border-2 border-white text-white font-montserrat font-bold text-[18px] px-6 py-4 rounded-[10px] hover:bg-white/20 transition-all duration-300 ${
                 isMobileMenuOpen ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
               style={{ transitionDelay: isMobileMenuOpen ? '450ms' : '0ms' }}
             >
               <Phone className="w-6 h-6" />
-              541-343-8000
+              541-362-3838
             </a>
 
             {/* Text/SMS Button */}

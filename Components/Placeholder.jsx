@@ -15,13 +15,13 @@ export default function Placeholder({ pageName }) {
             <div className="flex items-center gap-2 bg-gray-100 rounded-md px-3 py-2">
               <MessageSquareText className="w-6 h-6 text-ucblue-500" />
               <span className="text-ucblue-500 font-inter text-sm md:text-base font-medium hidden sm:inline">
-                541-343-8000
+                541-362-3838
               </span>
             </div>
             <div className="flex items-center gap-2 bg-gray-100 rounded-md px-3 py-2">
               <Phone className="w-6 h-6 text-ucblue-500" />
               <span className="text-ucblue-500 font-inter text-sm md:text-base font-medium">
-                541-343-8000
+                541-362-3838
               </span>
             </div>
           </div>

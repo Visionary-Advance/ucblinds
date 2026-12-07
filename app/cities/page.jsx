@@ -66,10 +66,10 @@ export default function CitiesOverview() {
             We may still be able to help! Contact us to discuss service availability in your area.
           </p>
           <a
-            href="tel:541-343-8000"
+            href="tel:541-362-3838"
             className="bg-white text-[#357cce] font-bold text-lg px-8 py-4 rounded-[5px] inline-block hover:bg-gray-100 transition-colors"
           >
-            Call Us: 541-343-8000
+            Call Us: 541-362-3838
           </a>
         </div>
       </div>
