@@ -38,7 +38,7 @@ export default function Contact(){
                     'Show you samples and design options',
                     'Provide a clear, no-obligation quote'
                 ],
-                outro: 'You can call 541-343-8000 or text 541-246-3002 to schedule your appointment.'
+                outro: 'You can call 541-362-3838 or text 541-246-3002 to schedule your appointment.'
             }
         },
         {
@@ -125,8 +125,8 @@ to hear from you.</p>
                     <div className="bg-gradient-to-br from-[#357CCE]/10 to-[#9FD7E9]/10 rounded-3xl p-6 hover:from-[#357CCE]/20 hover:to-[#9FD7E9]/20 transition-all">
                         <Phone className="w-10 h-10 text-[#357CCE] mb-4" />
                         <p className="font-montserrat text-xs text-gray-600 uppercase tracking-wider mb-2 font-bold">Call</p>
-                        <a href="tel:541-343-8000" className="font-montserrat text-sm lg:text-base text-black font-semibold hover:text-[#357CCE]">
-                            541-343-8000
+                        <a href="tel:541-362-3838" className="font-montserrat text-sm lg:text-base text-black font-semibold hover:text-[#357CCE]">
+                            541-362-3838
                         </a>
                     </div>
 
