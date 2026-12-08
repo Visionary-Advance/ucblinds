@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import BookingForm from "@/Components/BookingForm";
 import Image from "next/image";
-import { ChevronDown, MapPin, Phone, MessageSquare, Mail } from 'lucide-react';
+import { ChevronDown, MapPin, Phone, Mail } from 'lucide-react';
 
 
 
@@ -38,7 +38,7 @@ export default function Contact(){
                     'Show you samples and design options',
                     'Provide a clear, no-obligation quote'
                 ],
-                outro: 'You can call 541-362-3838 or text 541-246-3002 to schedule your appointment.'
+                outro: 'You can call 541-362-3838 to schedule your appointment.'
             }
         },
         {
@@ -111,7 +111,7 @@ to hear from you.</p>
 
             {/* Contact Info Grid - STYLE 5: Gradient Background Blocks */}
             <div className="w-11/12 mt-5 lg:w-10/12 mx-auto pb-16">
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
+                <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
                     {/* Address */}
                     <div className="col-span-2 lg:col-span-1 bg-gradient-to-br from-[#357CCE]/10 to-[#9FD7E9]/10 rounded-3xl p-6 hover:from-[#357CCE]/20 hover:to-[#9FD7E9]/20 transition-all">
                         <MapPin className="w-10 h-10 text-[#357CCE] mb-4" />
@@ -122,20 +122,11 @@ to hear from you.</p>
                     </div>
 
                     {/* Phone */}
-                    <div className="bg-gradient-to-br from-[#357CCE]/10 to-[#9FD7E9]/10 rounded-3xl p-6 hover:from-[#357CCE]/20 hover:to-[#9FD7E9]/20 transition-all">
+                    <div className="col-span-2 lg:col-span-1 bg-gradient-to-br from-[#357CCE]/10 to-[#9FD7E9]/10 rounded-3xl p-6 hover:from-[#357CCE]/20 hover:to-[#9FD7E9]/20 transition-all">
                         <Phone className="w-10 h-10 text-[#357CCE] mb-4" />
                         <p className="font-montserrat text-xs text-gray-600 uppercase tracking-wider mb-2 font-bold">Call</p>
                         <a href="tel:541-362-3838" className="font-montserrat text-sm lg:text-base text-black font-semibold hover:text-[#357CCE]">
                             541-362-3838
-                        </a>
-                    </div>
-
-                    {/* Text */}
-                    <div className="bg-gradient-to-br from-[#357CCE]/10 to-[#9FD7E9]/10 rounded-3xl p-6 hover:from-[#357CCE]/20 hover:to-[#9FD7E9]/20 transition-all">
-                        <MessageSquare className="w-10 h-10 text-[#357CCE] mb-4" />
-                        <p className="font-montserrat text-xs text-gray-600 uppercase tracking-wider mb-2 font-bold">Text</p>
-                        <a href="sms:541-246-3002" className="font-montserrat text-sm lg:text-base text-black font-semibold hover:text-[#357CCE]">
-                            541-246-3002
                         </a>
                     </div>
 

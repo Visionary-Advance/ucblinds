@@ -198,7 +198,7 @@ energy efficiency, and design — backed by exceptional customer care.          
             PO Box 70539, Springfield, OR 97475
           </p>
           <p className="font-[family-name:var(--font-roboto)] text-lg sm:text-xl text-white">
-            Call <a href="tel:541-362-3838" className="font-bold hover:underline">541-362-3838</a> or text <a href="sms:541-246-3002" className="font-bold hover:underline">541-246-3002</a> to connect with a UC Blinds expert today.
+            Call <a href="tel:541-362-3838" className="font-bold hover:underline">541-362-3838</a> to connect with a UC Blinds expert today.
           </p>
         </div>
       </section>

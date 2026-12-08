@@ -515,7 +515,7 @@ export default function BookingForm() {
                 <div className="bg-white p-6 rounded-[5px] border border-black/20">
                   <div className="space-y-4">
                     <p className="font-inter text-[14px] text-black/80 leading-relaxed">
-                      Do you Agree to receive text messages from UC Blinds sent from <span className="font-semibold">541-246-3002</span>. Message frequency varies based on communication needs and may include general conversational messaging and to provide customer assistance or address customers inquiries. Message and data rates may apply. Reply STOP or CANCEL at any time to opt-out of further text message communications. For assistance, reply HELP or contact support at: <span className="font-semibold">541-246-3002</span>
+                      Do you Agree to receive text messages from UC Blinds sent from <span className="font-semibold">541-362-3838</span>. Message frequency varies based on communication needs and may include general conversational messaging and to provide customer assistance or address customers inquiries. Message and data rates may apply. Reply STOP or CANCEL at any time to opt-out of further text message communications. For assistance, reply HELP or contact support at: <span className="font-semibold">541-362-3838</span>
                     </p>
 
                     {/* Checkboxes for Yes/No */}
@@ -530,7 +530,7 @@ export default function BookingForm() {
                           style={{ accentColor: '#357CCE' }}
                         />
                         <span className="font-inter text-[14px] text-black/80 group-hover:text-black">
-                          Yes, I agree to receive text messages from UC Blinds sent from 541-246-3002
+                          Yes, I agree to receive text messages from UC Blinds sent from 541-362-3838
                         </span>
                       </label>
 

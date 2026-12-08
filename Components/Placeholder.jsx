@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Phone, MessageSquareText, Menu, X } from "lucide-react";
+import { Phone, Menu, X } from "lucide-react";
 import { useState } from "react";
 
 export default function Placeholder({ pageName }) {
@@ -12,12 +12,6 @@ export default function Placeholder({ pageName }) {
         {/* Top Contact Bar */}
         <div className="bg-ucblue-500 py-2">
           <div className="container mx-auto px-4 flex justify-center items-center gap-4 md:gap-8">
-            <div className="flex items-center gap-2 bg-gray-100 rounded-md px-3 py-2">
-              <MessageSquareText className="w-6 h-6 text-ucblue-500" />
-              <span className="text-ucblue-500 font-inter text-sm md:text-base font-medium hidden sm:inline">
-                541-362-3838
-              </span>
-            </div>
             <div className="flex items-center gap-2 bg-gray-100 rounded-md px-3 py-2">
               <Phone className="w-6 h-6 text-ucblue-500" />
               <span className="text-ucblue-500 font-inter text-sm md:text-base font-medium">
