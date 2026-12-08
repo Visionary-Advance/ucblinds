@@ -36,7 +36,7 @@ export default function ContactHome() {
                     'Show you samples and design options',
                     'Provide a clear, no-obligation quote'
                 ],
-                outro: 'You can call 541-362-3838 or text 541-246-3002 to schedule your appointment.'
+                outro: 'You can call 541-362-3838 to schedule your appointment.'
             }
         },
         {
